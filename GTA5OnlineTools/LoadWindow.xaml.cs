@@ -107,7 +107,7 @@ public partial class LoadWindow
                 }
 
                 /////////////////////////////////////////////////////////////////////
-                DateTime targetDate = new DateTime(2026, 4, 6);
+                DateTime targetDate = new DateTime(2027, 4, 6);
                 DateTime currentDate = DateTime.Now;
 
                 if (currentDate > targetDate)
